@@ -7,7 +7,7 @@ Thumbs.db
 .env.*
 *.log
 
-# Dependency/build output (not expected for plain HTML)
+# Dependency/build output
 node_modules/
 dist/
 .netlify/
